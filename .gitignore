@@ -1,0 +1,16 @@
+# Ambiente Virtual
+.venv/
+venv/
+# Cache do Python
+__pycache__/
+*.pyc
+# Arquivos locais do flet
+.flet/
+# Credenciais 
+.env
+.env.*
+# Configurações do Vs Code
+.vscode/
+# Arquivos de compilação
+build/
+dist/
